@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-02)
+# GitHub Trending (Added at: 2026-12-03)
 
-### [sponsors/obra](https://github.com/sponsors/obra)
-- An agentic skills framework & software development methodology that works.
+### [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+- Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-### [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-- "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+### [nginx/nginx](https://github.com/nginx/nginx)
+- The official NGINX Open Source repository.
 
-### [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-- 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+### [sponsors/cathrynlavery](https://github.com/sponsors/cathrynlavery)
+- Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-### [cursor/plugins](https://github.com/cursor/plugins)
-- Cursor plugin specification and official plugins
+### [sponsors/mjmirza](https://github.com/sponsors/mjmirza)
+- Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 
-### [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
-- OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+### [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
+- The open-source agent for CI/CD reliability.
 
