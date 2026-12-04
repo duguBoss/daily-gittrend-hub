@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-03)
+# GitHub Trending (Added at: 2026-12-04)
 
-### [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-- Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+### [sponsors/mattpocock](https://github.com/sponsors/mattpocock)
+- Skills for Real Engineers. Straight from my .agents directory.
 
-### [nginx/nginx](https://github.com/nginx/nginx)
-- The official NGINX Open Source repository.
+### [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+- Bitcoin Core integration/staging tree
 
-### [sponsors/cathrynlavery](https://github.com/sponsors/cathrynlavery)
-- Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+### [thesysdev/openui](https://github.com/thesysdev/openui)
+- The Open Standard for Generative UI
 
-### [sponsors/mjmirza](https://github.com/sponsors/mjmirza)
-- Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+### [andrewyng/openworker](https://github.com/andrewyng/openworker)
+- 
 
-### [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
-- The open-source agent for CI/CD reliability.
+### [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)
+- 🎓 Um caminho para a educação autodidata em Ciência da Computação!
 
