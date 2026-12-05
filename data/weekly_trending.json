@@ -1,23 +1,5 @@
 [
   {
-    "full_name": "sponsors/toeverything",
-    "url": "https://github.com/sponsors/toeverything",
-    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-    "date_added": "2026-11-28"
-  },
-  {
-    "full_name": "XiaoYouChR/Ghost-Downloader-3",
-    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-    "description": "The only downloader you need. 下载器的集大成者。",
-    "date_added": "2026-11-28"
-  },
-  {
-    "full_name": "zhouxiaoka/autoclip",
-    "url": "https://github.com/zhouxiaoka/autoclip",
-    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "date_added": "2026-11-28"
-  },
-  {
     "full_name": "sponsors/elementalsouls",
     "url": "https://github.com/sponsors/elementalsouls",
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -124,5 +106,35 @@
     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
     "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
     "date_added": "2026-12-04"
+  },
+  {
+    "full_name": "sponsors/Infisical",
+    "url": "https://github.com/sponsors/Infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "date_added": "2026-12-05"
+  },
+  {
+    "full_name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "date_added": "2026-12-05"
+  },
+  {
+    "full_name": "sponsors/unslothai",
+    "url": "https://github.com/sponsors/unslothai",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "date_added": "2026-12-05"
+  },
+  {
+    "full_name": "sponsors/Niko1221",
+    "url": "https://github.com/sponsors/Niko1221",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "date_added": "2026-12-05"
+  },
+  {
+    "full_name": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "date_added": "2026-12-05"
   }
 ]

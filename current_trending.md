@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-04)
+# GitHub Trending (Added at: 2026-12-05)
 
-### [sponsors/mattpocock](https://github.com/sponsors/mattpocock)
-- Skills for Real Engineers. Straight from my .agents directory.
+### [sponsors/Infisical](https://github.com/sponsors/Infisical)
+- Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
-### [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
-- Bitcoin Core integration/staging tree
+### [jundot/omlx](https://github.com/jundot/omlx)
+- LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 
-### [thesysdev/openui](https://github.com/thesysdev/openui)
-- The Open Standard for Generative UI
+### [sponsors/unslothai](https://github.com/sponsors/unslothai)
+- Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
-### [andrewyng/openworker](https://github.com/andrewyng/openworker)
-- 
+### [sponsors/Niko1221](https://github.com/sponsors/Niko1221)
+- Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
-### [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)
-- 🎓 Um caminho para a educação autodidata em Ciência da Computação!
+### [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+- LLM inference in C/C++
 
