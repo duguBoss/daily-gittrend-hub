@@ -1,17 +1,5 @@
 [
   {
-    "full_name": "sponsors/elementalsouls",
-    "url": "https://github.com/sponsors/elementalsouls",
-    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "date_added": "2026-11-29"
-  },
-  {
-    "full_name": "google-labs-code/stitch-skills",
-    "url": "https://github.com/google-labs-code/stitch-skills",
-    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "date_added": "2026-11-29"
-  },
-  {
     "full_name": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
@@ -136,5 +124,35 @@
     "url": "https://github.com/ggml-org/llama.cpp",
     "description": "LLM inference in C/C++",
     "date_added": "2026-12-05"
+  },
+  {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "date_added": "2026-12-06"
+  },
+  {
+    "full_name": "sponsors/debpalash",
+    "url": "https://github.com/sponsors/debpalash",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "date_added": "2026-12-06"
+  },
+  {
+    "full_name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "date_added": "2026-12-06"
+  },
+  {
+    "full_name": "ArnasDon/wacrm",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "date_added": "2026-12-06"
+  },
+  {
+    "full_name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "date_added": "2026-12-06"
   }
 ]
