@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-06)
+# GitHub Trending (Added at: 2026-12-07)
 
-### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-- Chrome DevTools for coding agents
+### [sponsors/jesdga95](https://github.com/sponsors/jesdga95)
+- Local inference engine optimized for NVIDIA Blackwell
 
-### [sponsors/debpalash](https://github.com/sponsors/debpalash)
-- VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+### [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+- Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
-### [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-- Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+### [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)
+- A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
 
-### [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
-- Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+### [sponsors/flectar](https://github.com/sponsors/flectar)
+- Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 
-### [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-- Autonomous Hacking Agent for Red Team
+### [sponsors/jackwener](https://github.com/sponsors/jackwener)
+- Make Any Website into CLI & Use your logged-in browser by AI agent.
 

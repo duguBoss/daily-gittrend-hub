@@ -1,11 +1,5 @@
 [
   {
-    "full_name": "mvanhorn/last30days-skill",
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-    "date_added": "2026-11-30"
-  },
-  {
     "full_name": "sponsors/obra",
     "url": "https://github.com/sponsors/obra",
     "description": "An agentic skills framework & software development methodology that works.",
@@ -154,5 +148,35 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "date_added": "2026-12-06"
+  },
+  {
+    "full_name": "sponsors/jesdga95",
+    "url": "https://github.com/sponsors/jesdga95",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "date_added": "2026-12-07"
+  },
+  {
+    "full_name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "date_added": "2026-12-07"
+  },
+  {
+    "full_name": "lukasz-madon/awesome-remote-job",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "date_added": "2026-12-07"
+  },
+  {
+    "full_name": "sponsors/flectar",
+    "url": "https://github.com/sponsors/flectar",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "date_added": "2026-12-07"
+  },
+  {
+    "full_name": "sponsors/jackwener",
+    "url": "https://github.com/sponsors/jackwener",
+    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+    "date_added": "2026-12-07"
   }
 ]
