@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-07)
+# GitHub Trending (Added at: 2026-12-08)
 
-### [sponsors/jesdga95](https://github.com/sponsors/jesdga95)
-- Local inference engine optimized for NVIDIA Blackwell
+### [helm/helm](https://github.com/helm/helm)
+- The Kubernetes Package Manager
 
-### [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-- Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+### [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+- 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
-### [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)
-- A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
+### [sponsors/prettier](https://github.com/sponsors/prettier)
+- Prettier is an opinionated code formatter.
 
-### [sponsors/flectar](https://github.com/sponsors/flectar)
-- Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+### [fluxcd/flux2](https://github.com/fluxcd/flux2)
+- Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 
-### [sponsors/jackwener](https://github.com/sponsors/jackwener)
-- Make Any Website into CLI & Use your logged-in browser by AI agent.
+### [sponsors/rohitg00](https://github.com/sponsors/rohitg00)
+- Learn AI Engineering! Learn it. Build it. Ship it for others.
 
