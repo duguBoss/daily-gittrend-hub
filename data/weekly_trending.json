@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "sponsors/obra",
-    "url": "https://github.com/sponsors/obra",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "date_added": "2026-12-02"
-  },
-  {
-    "full_name": "HKUDS/CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "date_added": "2026-12-02"
-  },
-  {
-    "full_name": "jingyaogong/minimind",
-    "url": "https://github.com/jingyaogong/minimind",
-    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-    "date_added": "2026-12-02"
-  },
-  {
-    "full_name": "cursor/plugins",
-    "url": "https://github.com/cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "date_added": "2026-12-02"
-  },
-  {
-    "full_name": "openvinotoolkit/openvino",
-    "url": "https://github.com/openvinotoolkit/openvino",
-    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "date_added": "2026-12-02"
-  },
-  {
     "full_name": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -208,5 +178,35 @@
     "url": "https://github.com/sponsors/rohitg00",
     "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
     "date_added": "2026-12-08"
+  },
+  {
+    "full_name": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "date_added": "2026-12-09"
+  },
+  {
+    "full_name": "sponsors/mksglu",
+    "url": "https://github.com/sponsors/mksglu",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "date_added": "2026-12-09"
+  },
+  {
+    "full_name": "sponsors/PurpleDoubleD",
+    "url": "https://github.com/sponsors/PurpleDoubleD",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "date_added": "2026-12-09"
+  },
+  {
+    "full_name": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "date_added": "2026-12-09"
+  },
+  {
+    "full_name": "sponsors/ethanplusai",
+    "url": "https://github.com/sponsors/ethanplusai",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "date_added": "2026-12-09"
   }
 ]
