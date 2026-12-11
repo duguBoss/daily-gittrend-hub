@@ -1,65 +1,5 @@
 [
   {
-    "full_name": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "date_added": "2026-12-03"
-  },
-  {
-    "full_name": "nginx/nginx",
-    "url": "https://github.com/nginx/nginx",
-    "description": "The official NGINX Open Source repository.",
-    "date_added": "2026-12-03"
-  },
-  {
-    "full_name": "sponsors/cathrynlavery",
-    "url": "https://github.com/sponsors/cathrynlavery",
-    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "date_added": "2026-12-03"
-  },
-  {
-    "full_name": "sponsors/mjmirza",
-    "url": "https://github.com/sponsors/mjmirza",
-    "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-    "date_added": "2026-12-03"
-  },
-  {
-    "full_name": "Tracer-Cloud/opensre",
-    "url": "https://github.com/Tracer-Cloud/opensre",
-    "description": "The open-source agent for CI/CD reliability.",
-    "date_added": "2026-12-03"
-  },
-  {
-    "full_name": "sponsors/mattpocock",
-    "url": "https://github.com/sponsors/mattpocock",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "date_added": "2026-12-04"
-  },
-  {
-    "full_name": "bitcoin/bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "description": "Bitcoin Core integration/staging tree",
-    "date_added": "2026-12-04"
-  },
-  {
-    "full_name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "description": "The Open Standard for Generative UI",
-    "date_added": "2026-12-04"
-  },
-  {
-    "full_name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "description": "",
-    "date_added": "2026-12-04"
-  },
-  {
-    "full_name": "Universidade-Livre/ciencia-da-computacao",
-    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-    "date_added": "2026-12-04"
-  },
-  {
     "full_name": "sponsors/Infisical",
     "url": "https://github.com/sponsors/Infisical",
     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
@@ -208,5 +148,35 @@
     "url": "https://github.com/sponsors/ethanplusai",
     "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
     "date_added": "2026-12-09"
+  },
+  {
+    "full_name": "forcedotcom/sf-skills",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "date_added": "2026-12-11"
+  },
+  {
+    "full_name": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "date_added": "2026-12-11"
+  },
+  {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "date_added": "2026-12-11"
+  },
+  {
+    "full_name": "sponsors/zed-industries",
+    "url": "https://github.com/sponsors/zed-industries",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "date_added": "2026-12-11"
+  },
+  {
+    "full_name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "date_added": "2026-12-11"
   }
 ]
