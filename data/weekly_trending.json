@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "sponsors/Infisical",
-    "url": "https://github.com/sponsors/Infisical",
-    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "date_added": "2026-12-05"
-  },
-  {
-    "full_name": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "date_added": "2026-12-05"
-  },
-  {
-    "full_name": "sponsors/unslothai",
-    "url": "https://github.com/sponsors/unslothai",
-    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "date_added": "2026-12-05"
-  },
-  {
-    "full_name": "sponsors/Niko1221",
-    "url": "https://github.com/sponsors/Niko1221",
-    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "date_added": "2026-12-05"
-  },
-  {
-    "full_name": "ggml-org/llama.cpp",
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "description": "LLM inference in C/C++",
-    "date_added": "2026-12-05"
-  },
-  {
     "full_name": "ChromeDevTools/chrome-devtools-mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "description": "Chrome DevTools for coding agents",
@@ -178,5 +148,35 @@
     "url": "https://github.com/koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "date_added": "2026-12-11"
+  },
+  {
+    "full_name": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "date_added": "2026-12-12"
+  },
+  {
+    "full_name": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "date_added": "2026-12-12"
+  },
+  {
+    "full_name": "MiniMax-AI/minimax-code",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "date_added": "2026-12-12"
+  },
+  {
+    "full_name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "date_added": "2026-12-12"
+  },
+  {
+    "full_name": "sponsors/DietrichGebert",
+    "url": "https://github.com/sponsors/DietrichGebert",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "date_added": "2026-12-12"
   }
 ]
