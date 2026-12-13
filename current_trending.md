@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-12)
+# GitHub Trending (Added at: 2026-12-13)
 
-### [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-- A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+- ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
-### [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
-- 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+### [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
+- 
 
-### [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
-- MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+- The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
-### [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
-- Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+### [weave-os/router](https://github.com/weave-os/router)
+- Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
-### [sponsors/DietrichGebert](https://github.com/sponsors/DietrichGebert)
-- Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+### [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 

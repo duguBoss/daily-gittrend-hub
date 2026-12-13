@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "date_added": "2026-12-06"
-  },
-  {
-    "full_name": "sponsors/debpalash",
-    "url": "https://github.com/sponsors/debpalash",
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "date_added": "2026-12-06"
-  },
-  {
-    "full_name": "RinDig/icm-architect",
-    "url": "https://github.com/RinDig/icm-architect",
-    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "date_added": "2026-12-06"
-  },
-  {
-    "full_name": "ArnasDon/wacrm",
-    "url": "https://github.com/ArnasDon/wacrm",
-    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "date_added": "2026-12-06"
-  },
-  {
-    "full_name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "date_added": "2026-12-06"
-  },
-  {
     "full_name": "sponsors/jesdga95",
     "url": "https://github.com/sponsors/jesdga95",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
@@ -178,5 +148,35 @@
     "url": "https://github.com/sponsors/DietrichGebert",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "date_added": "2026-12-12"
+  },
+  {
+    "full_name": "BaaRai/ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "date_added": "2026-12-13"
+  },
+  {
+    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "date_added": "2026-12-13"
+  },
+  {
+    "full_name": "CopilotKit/OpenBot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "date_added": "2026-12-13"
+  },
+  {
+    "full_name": "weave-os/router",
+    "url": "https://github.com/weave-os/router",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "date_added": "2026-12-13"
+  },
+  {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "date_added": "2026-12-13"
   }
 ]
