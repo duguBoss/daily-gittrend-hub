@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "sponsors/jesdga95",
-    "url": "https://github.com/sponsors/jesdga95",
-    "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "date_added": "2026-12-07"
-  },
-  {
-    "full_name": "magnitudedev/magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "date_added": "2026-12-07"
-  },
-  {
-    "full_name": "lukasz-madon/awesome-remote-job",
-    "url": "https://github.com/lukasz-madon/awesome-remote-job",
-    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-    "date_added": "2026-12-07"
-  },
-  {
-    "full_name": "sponsors/flectar",
-    "url": "https://github.com/sponsors/flectar",
-    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-    "date_added": "2026-12-07"
-  },
-  {
-    "full_name": "sponsors/jackwener",
-    "url": "https://github.com/sponsors/jackwener",
-    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-    "date_added": "2026-12-07"
-  },
-  {
     "full_name": "helm/helm",
     "url": "https://github.com/helm/helm",
     "description": "The Kubernetes Package Manager",
@@ -178,5 +148,35 @@
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "date_added": "2026-12-13"
+  },
+  {
+    "full_name": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "date_added": "2026-12-14"
+  },
+  {
+    "full_name": "sponsors/AlexsJones",
+    "url": "https://github.com/sponsors/AlexsJones",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "date_added": "2026-12-14"
+  },
+  {
+    "full_name": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "date_added": "2026-12-14"
+  },
+  {
+    "full_name": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "description": "An OSINT tool to search for accounts by username and email in social networks.",
+    "date_added": "2026-12-14"
+  },
+  {
+    "full_name": "sponsors/abhinavxd",
+    "url": "https://github.com/sponsors/abhinavxd",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "date_added": "2026-12-14"
   }
 ]

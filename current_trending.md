@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-13)
+# GitHub Trending (Added at: 2026-12-14)
 
-### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-- ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+### [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+- Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
-### [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
-- 
+### [sponsors/AlexsJones](https://github.com/sponsors/AlexsJones)
+- Hundreds of models & providers. One command to find what runs on your hardware.
 
-### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
-- The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+### [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+- Kronos: A Foundation Model for the Language of Financial Markets
 
-### [weave-os/router](https://github.com/weave-os/router)
-- Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
+### [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
+- An OSINT tool to search for accounts by username and email in social networks.
 
-### [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-- 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+### [sponsors/abhinavxd](https://github.com/sponsors/abhinavxd)
+- Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
 
