@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-14)
+# GitHub Trending (Added at: 2026-12-15)
 
-### [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
-- Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+### [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
-### [sponsors/AlexsJones](https://github.com/sponsors/AlexsJones)
-- Hundreds of models & providers. One command to find what runs on your hardware.
+### [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+- Minecraft 26.3 rewritten in Rust.
 
-### [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
-- Kronos: A Foundation Model for the Language of Financial Markets
+### [openai/skills](https://github.com/openai/skills)
+- Skills Catalog for Codex
 
-### [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
-- An OSINT tool to search for accounts by username and email in social networks.
+### [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+- Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
-### [sponsors/abhinavxd](https://github.com/sponsors/abhinavxd)
-- Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+### [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+- qBittorrent BitTorrent client
 
