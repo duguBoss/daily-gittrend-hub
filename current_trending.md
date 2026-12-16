@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-15)
+# GitHub Trending (Added at: 2026-12-16)
 
-### [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-- Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+### [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+- Autonomous Hacking Agent for Red Team
 
-### [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-- Minecraft 26.3 rewritten in Rust.
+### [sponsors/obra](https://github.com/sponsors/obra)
+- An agentic skills framework & software development methodology that works.
 
-### [openai/skills](https://github.com/openai/skills)
-- Skills Catalog for Codex
+### [sponsors/mksglu](https://github.com/sponsors/mksglu)
+- Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
-### [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-- Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+### [sponsors/mattpocock](https://github.com/sponsors/mattpocock)
+- Skills for Real Engineers. Straight from my .agents directory.
 
-### [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
-- qBittorrent BitTorrent client
+### [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+- A fast, native Microsoft Teams chat client.
 
