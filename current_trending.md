@@ -1,17 +1,14 @@
-# GitHub Trending (Added at: 2026-12-16)
+# GitHub Trending (Added at: 2026-12-17)
 
-### [openai/plugins](https://github.com/openai/plugins)
-- OpenAI Plugins
+### [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+- Skills for the Gemini API, SDK and model/agent interactions
 
-### [sponsors/danieldaeschle](https://github.com/sponsors/danieldaeschle)
-- A fast, native Microsoft Teams chat client.
+### [sponsors/gofiber](https://github.com/sponsors/gofiber)
+- ⚡️ Express inspired web framework written in Go
 
-### [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-- from vibe coding to agentic engineering - practice makes claude perfect
+### [commaai/openpilot](https://github.com/commaai/openpilot)
+- openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
 
-### [Zaneris/passenger](https://github.com/Zaneris/passenger)
-- An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-
-### [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
-- 
+### [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+- Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 

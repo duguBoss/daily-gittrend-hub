@@ -208,5 +208,29 @@
     "url": "https://github.com/jamwithai/production-agentic-rag-course",
     "description": "",
     "date_added": "2026-12-16"
+  },
+  {
+    "full_name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "date_added": "2026-12-17"
+  },
+  {
+    "full_name": "sponsors/gofiber",
+    "url": "https://github.com/sponsors/gofiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "date_added": "2026-12-17"
+  },
+  {
+    "full_name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "date_added": "2026-12-17"
+  },
+  {
+    "full_name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "date_added": "2026-12-17"
   }
 ]
