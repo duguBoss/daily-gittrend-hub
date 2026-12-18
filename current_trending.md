@@ -1,14 +1,17 @@
-# GitHub Trending (Added at: 2026-12-17)
+# GitHub Trending (Added at: 2026-12-18)
 
-### [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
-- Skills for the Gemini API, SDK and model/agent interactions
+### [sponsors/Leonxlnx](https://github.com/sponsors/Leonxlnx)
+- Cinematic launch films and motion design from code, directed by your coding agent.
 
-### [sponsors/gofiber](https://github.com/sponsors/gofiber)
-- ⚡️ Express inspired web framework written in Go
+### [php/php-src](https://github.com/php/php-src)
+- The PHP Interpreter
 
-### [commaai/openpilot](https://github.com/commaai/openpilot)
-- openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+### [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+- Open, Multi-modal Catalog for Data & AI
 
-### [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
-- Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+### [sponsors/fastrepl](https://github.com/sponsors/fastrepl)
+- Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+### [sponsors/vllm-project](https://github.com/sponsors/vllm-project)
+- Community maintained hardware plugin for vLLM on Huawei Ascend
 

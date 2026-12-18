@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "forcedotcom/sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "date_added": "2026-12-11"
-  },
-  {
-    "full_name": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "date_added": "2026-12-11"
-  },
-  {
-    "full_name": "XiaomingX/ai-money-maker-handbook",
-    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-    "date_added": "2026-12-11"
-  },
-  {
-    "full_name": "sponsors/zed-industries",
-    "url": "https://github.com/sponsors/zed-industries",
-    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "date_added": "2026-12-11"
-  },
-  {
-    "full_name": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "date_added": "2026-12-11"
-  },
-  {
     "full_name": "cloudflare/security-audit-skill",
     "url": "https://github.com/cloudflare/security-audit-skill",
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
@@ -232,5 +202,35 @@
     "url": "https://github.com/aquasecurity/trivy",
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "date_added": "2026-12-17"
+  },
+  {
+    "full_name": "sponsors/Leonxlnx",
+    "url": "https://github.com/sponsors/Leonxlnx",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "date_added": "2026-12-18"
+  },
+  {
+    "full_name": "php/php-src",
+    "url": "https://github.com/php/php-src",
+    "description": "The PHP Interpreter",
+    "date_added": "2026-12-18"
+  },
+  {
+    "full_name": "unitycatalog/unitycatalog",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "date_added": "2026-12-18"
+  },
+  {
+    "full_name": "sponsors/fastrepl",
+    "url": "https://github.com/sponsors/fastrepl",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "date_added": "2026-12-18"
+  },
+  {
+    "full_name": "sponsors/vllm-project",
+    "url": "https://github.com/sponsors/vllm-project",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "date_added": "2026-12-18"
   }
 ]
