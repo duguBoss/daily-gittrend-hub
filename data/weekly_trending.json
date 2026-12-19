@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "cloudflare/security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "date_added": "2026-12-12"
-  },
-  {
-    "full_name": "KKKKhazix/khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "date_added": "2026-12-12"
-  },
-  {
-    "full_name": "MiniMax-AI/minimax-code",
-    "url": "https://github.com/MiniMax-AI/minimax-code",
-    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "date_added": "2026-12-12"
-  },
-  {
-    "full_name": "MervinPraison/PraisonAI",
-    "url": "https://github.com/MervinPraison/PraisonAI",
-    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "date_added": "2026-12-12"
-  },
-  {
-    "full_name": "sponsors/DietrichGebert",
-    "url": "https://github.com/sponsors/DietrichGebert",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "date_added": "2026-12-12"
-  },
-  {
     "full_name": "BaaRai/ARTEX",
     "url": "https://github.com/BaaRai/ARTEX",
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -232,5 +202,35 @@
     "url": "https://github.com/sponsors/vllm-project",
     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "date_added": "2026-12-18"
+  },
+  {
+    "full_name": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "date_added": "2026-12-19"
+  },
+  {
+    "full_name": "sponsors/sickn33",
+    "url": "https://github.com/sponsors/sickn33",
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "date_added": "2026-12-19"
+  },
+  {
+    "full_name": "sponsors/HiveForensics-AI",
+    "url": "https://github.com/sponsors/HiveForensics-AI",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "date_added": "2026-12-19"
+  },
+  {
+    "full_name": "NVIDIA/physicsnemo",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "date_added": "2026-12-19"
+  },
+  {
+    "full_name": "antirez/ds4",
+    "url": "https://github.com/antirez/ds4",
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "date_added": "2026-12-19"
   }
 ]
