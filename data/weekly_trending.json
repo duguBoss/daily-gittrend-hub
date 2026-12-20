@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "date_added": "2026-12-13"
-  },
-  {
-    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "description": "",
-    "date_added": "2026-12-13"
-  },
-  {
-    "full_name": "CopilotKit/OpenBot",
-    "url": "https://github.com/CopilotKit/OpenBot",
-    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-    "date_added": "2026-12-13"
-  },
-  {
-    "full_name": "weave-os/router",
-    "url": "https://github.com/weave-os/router",
-    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-    "date_added": "2026-12-13"
-  },
-  {
-    "full_name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "date_added": "2026-12-13"
-  },
-  {
     "full_name": "KeygraphHQ/shannon",
     "url": "https://github.com/KeygraphHQ/shannon",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
@@ -232,5 +202,35 @@
     "url": "https://github.com/antirez/ds4",
     "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
     "date_added": "2026-12-19"
+  },
+  {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "date_added": "2026-12-20"
+  },
+  {
+    "full_name": "sponsors/1jehuang",
+    "url": "https://github.com/sponsors/1jehuang",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "date_added": "2026-12-20"
+  },
+  {
+    "full_name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "description": "",
+    "date_added": "2026-12-20"
+  },
+  {
+    "full_name": "SnailSploit/Claude-Red",
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "date_added": "2026-12-20"
+  },
+  {
+    "full_name": "immich-app/immich",
+    "url": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "date_added": "2026-12-20"
   }
 ]
