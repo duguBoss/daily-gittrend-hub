@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "KeygraphHQ/shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "date_added": "2026-12-14"
-  },
-  {
-    "full_name": "sponsors/AlexsJones",
-    "url": "https://github.com/sponsors/AlexsJones",
-    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "date_added": "2026-12-14"
-  },
-  {
-    "full_name": "shiyu-coder/Kronos",
-    "url": "https://github.com/shiyu-coder/Kronos",
-    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "date_added": "2026-12-14"
-  },
-  {
-    "full_name": "antoniaci/blackbird",
-    "url": "https://github.com/antoniaci/blackbird",
-    "description": "An OSINT tool to search for accounts by username and email in social networks.",
-    "date_added": "2026-12-14"
-  },
-  {
-    "full_name": "sponsors/abhinavxd",
-    "url": "https://github.com/sponsors/abhinavxd",
-    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-    "date_added": "2026-12-14"
-  },
-  {
     "full_name": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -232,5 +202,35 @@
     "url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
     "date_added": "2026-12-20"
+  },
+  {
+    "full_name": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "date_added": "2026-12-21"
+  },
+  {
+    "full_name": "sponsors/debpalash",
+    "url": "https://github.com/sponsors/debpalash",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "date_added": "2026-12-21"
+  },
+  {
+    "full_name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "date_added": "2026-12-21"
+  },
+  {
+    "full_name": "NVIDIA/garak",
+    "url": "https://github.com/NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "date_added": "2026-12-21"
+  },
+  {
+    "full_name": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "date_added": "2026-12-21"
   }
 ]
