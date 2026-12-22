@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-21)
+# GitHub Trending (Added at: 2026-12-22)
 
-### [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-- The #1 Open Source Pentest Harness
+### [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+- NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
-### [sponsors/debpalash](https://github.com/sponsors/debpalash)
-- VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+### [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+- A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
-### [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-- "Vibe-Trading: Your Personal Trading Agent"
+### [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+- Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
-### [NVIDIA/garak](https://github.com/NVIDIA/garak)
-- the LLM vulnerability scanner
+### [google/skills](https://github.com/google/skills)
+- Agent Skills for Google products and technologies
 
-### [scenario-labs/skills](https://github.com/scenario-labs/skills)
-- Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+### [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+- Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
