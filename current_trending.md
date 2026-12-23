@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-22)
+# GitHub Trending (Added at: 2026-12-23)
 
-### [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-- NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+### [MengTo/Skills](https://github.com/MengTo/Skills)
+- Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
-### [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-- A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+### [sponsors/twbs](https://github.com/sponsors/twbs)
+- The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
 
-### [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-- Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-### [google/skills](https://github.com/google/skills)
-- Agent Skills for Google products and technologies
+### [earendil-works/pi](https://github.com/earendil-works/pi)
+- AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
-### [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-- Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+### [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+- UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 
