@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-23)
+# GitHub Trending (Added at: 2026-12-24)
 
-### [MengTo/Skills](https://github.com/MengTo/Skills)
-- Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+### [google-gemini/demolab](https://github.com/google-gemini/demolab)
+- Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
-### [sponsors/twbs](https://github.com/sponsors/twbs)
-- The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+### [stablyai/orca](https://github.com/stablyai/orca)
+- Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+### [sponsors/f](https://github.com/sponsors/f)
+- f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 
-### [earendil-works/pi](https://github.com/earendil-works/pi)
-- AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+### [sponsors/hacksider](https://github.com/sponsors/hacksider)
+- real time face swap and one-click video deepfake with only a single image
 
-### [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-- UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+### [sponsors/BerriAI](https://github.com/sponsors/BerriAI)
+- The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
 
