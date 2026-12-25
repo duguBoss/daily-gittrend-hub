@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-24)
+# GitHub Trending (Added at: 2026-12-25)
 
-### [google-gemini/demolab](https://github.com/google-gemini/demolab)
-- Skills, prompts, and scripts used to build and reproduce Gemini model demos
+### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+- dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 
-### [stablyai/orca](https://github.com/stablyai/orca)
-- Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+### [mlflow/mlflow](https://github.com/mlflow/mlflow)
+- The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
-### [sponsors/f](https://github.com/sponsors/f)
-- f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+### [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+- Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
-### [sponsors/hacksider](https://github.com/sponsors/hacksider)
-- real time face swap and one-click video deepfake with only a single image
+### [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+- DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 
-### [sponsors/BerriAI](https://github.com/sponsors/BerriAI)
-- The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+### [sponsors/pydantic](https://github.com/sponsors/pydantic)
+- A secure Python sandbox, written in Rust, for code written by AI.
 
