@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "google/GNM",
-    "url": "https://github.com/google/GNM",
-    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "date_added": "2026-12-19"
-  },
-  {
-    "full_name": "sponsors/sickn33",
-    "url": "https://github.com/sponsors/sickn33",
-    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "date_added": "2026-12-19"
-  },
-  {
-    "full_name": "sponsors/HiveForensics-AI",
-    "url": "https://github.com/sponsors/HiveForensics-AI",
-    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-    "date_added": "2026-12-19"
-  },
-  {
-    "full_name": "NVIDIA/physicsnemo",
-    "url": "https://github.com/NVIDIA/physicsnemo",
-    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-    "date_added": "2026-12-19"
-  },
-  {
-    "full_name": "antirez/ds4",
-    "url": "https://github.com/antirez/ds4",
-    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-    "date_added": "2026-12-19"
-  },
-  {
     "full_name": "ag-ui-protocol/ag-ui",
     "url": "https://github.com/ag-ui-protocol/ag-ui",
     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -208,5 +178,35 @@
     "url": "https://github.com/sponsors/pydantic",
     "description": "A secure Python sandbox, written in Rust, for code written by AI.",
     "date_added": "2026-12-25"
+  },
+  {
+    "full_name": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "date_added": "2026-12-26"
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "date_added": "2026-12-26"
+  },
+  {
+    "full_name": "google/or-tools",
+    "url": "https://github.com/google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "date_added": "2026-12-26"
+  },
+  {
+    "full_name": "anthropics/claude-code-action",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "description": "",
+    "date_added": "2026-12-26"
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "date_added": "2026-12-26"
   }
 ]
