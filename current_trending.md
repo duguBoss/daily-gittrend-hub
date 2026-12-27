@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-26)
+# GitHub Trending (Added at: 2026-12-27)
 
-### [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-- 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+- Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
-### [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-- Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+### [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+- Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
 
-### [google/or-tools](https://github.com/google/or-tools)
-- Google's Operations Research tools:
+### [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+- Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
-### [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
-- 
+### [openai/whisper](https://github.com/openai/whisper)
+- Robust Speech Recognition via Large-Scale Weak Supervision
 
-### [thesysdev/openui](https://github.com/thesysdev/openui)
-- The Open Standard for Generative UI
+### [HeyPuter/everything](https://github.com/HeyPuter/everything)
+- We're rebuilding and open-sourcing the world’s software from scratch.
 

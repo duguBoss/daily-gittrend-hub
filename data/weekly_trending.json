@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "ag-ui-protocol/ag-ui",
-    "url": "https://github.com/ag-ui-protocol/ag-ui",
-    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-    "date_added": "2026-12-20"
-  },
-  {
-    "full_name": "sponsors/1jehuang",
-    "url": "https://github.com/sponsors/1jehuang",
-    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "date_added": "2026-12-20"
-  },
-  {
-    "full_name": "google-research/harness2",
-    "url": "https://github.com/google-research/harness2",
-    "description": "",
-    "date_added": "2026-12-20"
-  },
-  {
-    "full_name": "SnailSploit/Claude-Red",
-    "url": "https://github.com/SnailSploit/Claude-Red",
-    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-    "date_added": "2026-12-20"
-  },
-  {
-    "full_name": "immich-app/immich",
-    "url": "https://github.com/immich-app/immich",
-    "description": "High performance self-hosted photo and video management solution.",
-    "date_added": "2026-12-20"
-  },
-  {
     "full_name": "openhackai/OpenHack",
     "url": "https://github.com/openhackai/OpenHack",
     "description": "The #1 Open Source Pentest Harness",
@@ -208,5 +178,35 @@
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "date_added": "2026-12-26"
+  },
+  {
+    "full_name": "Panniantong/Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "date_added": "2026-12-27"
+  },
+  {
+    "full_name": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "date_added": "2026-12-27"
+  },
+  {
+    "full_name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "date_added": "2026-12-27"
+  },
+  {
+    "full_name": "openai/whisper",
+    "url": "https://github.com/openai/whisper",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "date_added": "2026-12-27"
+  },
+  {
+    "full_name": "HeyPuter/everything",
+    "url": "https://github.com/HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "date_added": "2026-12-27"
   }
 ]
