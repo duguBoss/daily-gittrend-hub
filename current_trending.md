@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-27)
+# GitHub Trending (Added at: 2026-12-28)
 
-### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-- Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+### [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+- Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 
-### [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
-- Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+### [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+- Autonomous Hacking Agent for Red Team
 
-### [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-- Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+### [NVIDIA/warp](https://github.com/NVIDIA/warp)
+- A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 
-### [openai/whisper](https://github.com/openai/whisper)
-- Robust Speech Recognition via Large-Scale Weak Supervision
+### [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
+- Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 
-### [HeyPuter/everything](https://github.com/HeyPuter/everything)
-- We're rebuilding and open-sourcing the world’s software from scratch.
+### [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+- Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 
