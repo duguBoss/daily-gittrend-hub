@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "date_added": "2026-12-22"
-  },
-  {
-    "full_name": "deepseek-ai/3FS",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "date_added": "2026-12-22"
-  },
-  {
-    "full_name": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "date_added": "2026-12-22"
-  },
-  {
-    "full_name": "google/skills",
-    "url": "https://github.com/google/skills",
-    "description": "Agent Skills for Google products and technologies",
-    "date_added": "2026-12-22"
-  },
-  {
-    "full_name": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "date_added": "2026-12-22"
-  },
-  {
     "full_name": "MengTo/Skills",
     "url": "https://github.com/MengTo/Skills",
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
@@ -208,5 +178,35 @@
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
     "date_added": "2026-12-28"
+  },
+  {
+    "full_name": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "date_added": "2026-12-29"
+  },
+  {
+    "full_name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "date_added": "2026-12-29"
+  },
+  {
+    "full_name": "sponsors/mattpocock",
+    "url": "https://github.com/sponsors/mattpocock",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "date_added": "2026-12-29"
+  },
+  {
+    "full_name": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "date_added": "2026-12-29"
+  },
+  {
+    "full_name": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "date_added": "2026-12-29"
   }
 ]

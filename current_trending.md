@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-28)
+# GitHub Trending (Added at: 2026-12-29)
 
-### [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-- Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+### [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
+- Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
 
-### [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-- Autonomous Hacking Agent for Red Team
+### [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+- RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
-### [NVIDIA/warp](https://github.com/NVIDIA/warp)
-- A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+### [sponsors/mattpocock](https://github.com/sponsors/mattpocock)
+- Skills for Real Engineers. Straight from my .agents directory.
 
-### [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
-- Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+### [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
-### [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
-- Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- The agent that grows with you
 
