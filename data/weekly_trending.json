@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "MengTo/Skills",
-    "url": "https://github.com/MengTo/Skills",
-    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "date_added": "2026-12-23"
-  },
-  {
-    "full_name": "sponsors/twbs",
-    "url": "https://github.com/sponsors/twbs",
-    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "date_added": "2026-12-23"
-  },
-  {
-    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "date_added": "2026-12-23"
-  },
-  {
-    "full_name": "earendil-works/pi",
-    "url": "https://github.com/earendil-works/pi",
-    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "date_added": "2026-12-23"
-  },
-  {
-    "full_name": "Jakubantalik/transitions.dev",
-    "url": "https://github.com/Jakubantalik/transitions.dev",
-    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "date_added": "2026-12-23"
-  },
-  {
     "full_name": "google-gemini/demolab",
     "url": "https://github.com/google-gemini/demolab",
     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
@@ -208,5 +178,35 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
     "date_added": "2026-12-29"
+  },
+  {
+    "full_name": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "date_added": "2026-12-30"
+  },
+  {
+    "full_name": "OpenBMB/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "date_added": "2026-12-30"
+  },
+  {
+    "full_name": "sponsors/coreyhaines31",
+    "url": "https://github.com/sponsors/coreyhaines31",
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "date_added": "2026-12-30"
+  },
+  {
+    "full_name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "date_added": "2026-12-30"
+  },
+  {
+    "full_name": "sponsors/obra",
+    "url": "https://github.com/sponsors/obra",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "date_added": "2026-12-30"
   }
 ]
