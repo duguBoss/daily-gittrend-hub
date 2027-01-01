@@ -1,35 +1,5 @@
 [
   {
-    "full_name": "ccch1mneyyy/dsh-Go",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "date_added": "2026-12-25"
-  },
-  {
-    "full_name": "mlflow/mlflow",
-    "url": "https://github.com/mlflow/mlflow",
-    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "date_added": "2026-12-25"
-  },
-  {
-    "full_name": "Gamer92000/echo-dot-assist",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "date_added": "2026-12-25"
-  },
-  {
-    "full_name": "ccch1mneyyy/dsh-TUI",
-    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-    "date_added": "2026-12-25"
-  },
-  {
-    "full_name": "sponsors/pydantic",
-    "url": "https://github.com/sponsors/pydantic",
-    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-    "date_added": "2026-12-25"
-  },
-  {
     "full_name": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
@@ -208,5 +178,35 @@
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
     "date_added": "2026-12-31"
+  },
+  {
+    "full_name": "t8y2/motty",
+    "url": "https://github.com/t8y2/motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "date_added": "2027-01-01"
+  },
+  {
+    "full_name": "sponsors/AlexsJones",
+    "url": "https://github.com/sponsors/AlexsJones",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "date_added": "2027-01-01"
+  },
+  {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "date_added": "2027-01-01"
+  },
+  {
+    "full_name": "google/osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "date_added": "2027-01-01"
+  },
+  {
+    "full_name": "LadybirdBrowser/ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "date_added": "2027-01-01"
   }
 ]

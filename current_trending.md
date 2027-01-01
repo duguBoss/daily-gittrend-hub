@@ -1,17 +1,17 @@
-# GitHub Trending (Added at: 2026-12-31)
+# GitHub Trending (Added at: 2027-01-01)
 
-### [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
-- Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+### [t8y2/motty](https://github.com/t8y2/motty)
+- SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 
-### [sponsors/soxoj](https://github.com/sponsors/soxoj)
-- 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+### [sponsors/AlexsJones](https://github.com/sponsors/AlexsJones)
+- Hundreds of models & providers. One command to find what runs on your hardware.
 
-### [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
-- 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+### [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
+- See, listen, and speak while thinking and acting.
 
-### [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-- An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+### [google/osv-scanner](https://github.com/google/osv-scanner)
+- Vulnerability scanner written in Go which uses the data provided by https://osv.dev
 
-### [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
-- UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+### [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+- Truly independent web browser
 
